@@ -1,61 +1,239 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090909">
-<meta name="description" content="Blink RP — Modern RolePlay. Твоя история начинается здесь.">
-<meta property="og:title" content="Blink RP — Modern RolePlay">
-<meta property="og:description" content="Подключайся к Blink RP — 80.242.59.112:7909">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Blink RP — Modern RolePlay</title>
 <style>
-:root{--bg:#090909;--panel:#111;--panel2:#171717;--orange:#ff7900;--orange2:#ff9b24;--white:#f5f2ed;--muted:#a19b94;--line:#ffffff16}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(1200px,calc(100% - 48px));margin:auto}
-header{height:88px;position:absolute;inset:0 0 auto;z-index:5;border-bottom:1px solid #ffffff12;background:linear-gradient(#050505c9,transparent);}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}.brand img{width:53px;height:53px;object-fit:contain;border-radius:10px}.brand b{font-size:17px;letter-spacing:.13em;font-weight:950}.brand small{display:block;color:#a8a29a;font-size:9px;letter-spacing:.27em;font-weight:800}.links{display:flex;gap:34px;color:#c5c0ba;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.links a:hover{color:var(--orange)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;background:var(--orange);color:#090909;font-size:12px;font-weight:950;letter-spacing:.09em;text-transform:uppercase;border:1px solid var(--orange);transition:.2s;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}.btn:hover{background:var(--orange2);transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--white);border-color:#ffffff45;clip-path:none}.btn.ghost:hover{border-color:var(--orange);color:var(--orange)}
-.hero{min-height:790px;display:flex;align-items:center;position:relative;overflow:hidden;padding:145px 0 90px;background:radial-gradient(ellipse at 78% 48%,#8d3b0750,transparent 35%),linear-gradient(115deg,#090909 10%,#11100e 65%,#1b1008)}
-.hero:before{content:"";position:absolute;inset:0;opacity:.18;background:linear-gradient(90deg,transparent 49.8%,#ffffff18 50%,transparent 50.2%),linear-gradient(0deg,transparent 49.8%,#ffffff10 50%,transparent 50.2%);background-size:90px 90px;mask-image:linear-gradient(90deg,transparent,#000)}
-.hero:after{content:"";position:absolute;width:570px;height:570px;border:1px solid #ff790027;border-radius:50%;right:5%;top:12%;box-shadow:0 0 0 45px #ff79000b,0 0 0 90px #ff790008}
-.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--orange);font-size:11px;font-weight:950;letter-spacing:.27em;text-transform:uppercase}.eyebrow:before{content:"";width:34px;height:2px;background:var(--orange)}
-h1{font-size:clamp(58px,9vw,112px);line-height:.88;letter-spacing:-.075em;margin:24px 0 22px;font-weight:1000;text-transform:uppercase}h1 span{color:var(--orange)}.sub{font-size:19px;color:#c3bdb5;max-width:530px;margin:0 0 34px}.actions{display:flex;gap:13px;flex-wrap:wrap}
-.logo-stage{position:relative;display:grid;place-items:center;min-height:420px}.logo-stage:before{content:"";position:absolute;width:330px;height:330px;border-radius:50%;background:#ff79001a;filter:blur(70px)}.logo-stage img{position:relative;width:min(100%,440px);aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 25px 45px #000) drop-shadow(0 0 30px #ff790025)}
-.ipbar{display:inline-flex;align-items:center;gap:17px;margin-top:40px;padding:12px 14px;border:1px solid #ffffff25;background:#ffffff08}.ipbar span{font-size:10px;color:#aaa39b;letter-spacing:.18em;font-weight:900}.ipbar strong{font:700 15px Consolas,monospace;letter-spacing:.04em}.copy{border:0;background:#29231d;color:var(--orange);font-size:10px;font-weight:900;padding:9px 11px;cursor:pointer}.copy:hover{background:var(--orange);color:#111}
-section{padding:105px 0}.section-head{max-width:650px;margin-bottom:42px}.tag{color:var(--orange);font-size:10px;font-weight:950;letter-spacing:.28em;text-transform:uppercase}.heading{font-size:clamp(34px,5vw,55px);line-height:1.02;letter-spacing:-.055em;margin:14px 0}.desc{color:var(--muted);margin:0;max-width:590px}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{background:linear-gradient(145deg,#171717,#101010);border:1px solid var(--line);padding:30px;min-height:215px;position:relative;overflow:hidden}.feature:after{content:"";position:absolute;width:100px;height:100px;border:1px solid #ff790020;right:-45px;bottom:-45px;transform:rotate(45deg)}.num{color:var(--orange);font:900 12px Consolas,monospace;letter-spacing:.14em}.feature h3{font-size:19px;margin:28px 0 8px}.feature p{font-size:13px;color:var(--muted);margin:0}
-.start{background:#101010;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.step{border-top:2px solid #3a3026;padding-top:20px}.step .num{font-size:11px}.step h3{margin:12px 0 7px}.step p{color:var(--muted);font-size:13px;margin:0}
-.callout{padding:70px 0}.callout-box{padding:clamp(30px,6vw,58px);border:1px solid #ff79005c;background:linear-gradient(110deg,#1b130b,#111);display:flex;align-items:center;justify-content:space-between;gap:25px;position:relative;overflow:hidden}.callout-box:after{content:"B";position:absolute;right:20%;top:-120px;font-size:360px;line-height:1;font-weight:1000;color:#ff790008;pointer-events:none}.callout-box>*{position:relative;z-index:1}.callout h2{font-size:clamp(34px,5vw,52px);line-height:1;margin:12px 0}.callout p{color:var(--muted);margin:0}
-footer{border-top:1px solid var(--line);padding:27px 0;color:#8f8982;font-size:11px}.foot{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.foot b{color:#eee;letter-spacing:.12em}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#201a13;border:1px solid #ff790080;color:#fff;padding:12px 18px;font-size:12px;opacity:0;transition:.2s;z-index:10}.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:800px){.links{display:none}.hero-inner{grid-template-columns:1fr}.hero{min-height:auto;padding:145px 0 75px}.logo-stage{min-height:260px}.logo-stage img{width:min(75%,310px)}.hero:after{width:320px;height:320px;right:-100px;top:48%}.features,.steps{grid-template-columns:1fr}.feature{min-height:175px}.callout-box{align-items:flex-start;flex-direction:column}section{padding:75px 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style></head>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --bg:#090909;
+  --panel:#141414;
+  --orange:#ff7417;
+  --text:#fff;
+  --muted:#929292;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+header{
+  height:82px;padding:0 7%;display:flex;align-items:center;
+  justify-content:space-between;border-bottom:1px solid #252525;
+  position:sticky;top:0;background:#090909ed;z-index:10;
+}
+.logo{font-size:25px;font-weight:900;letter-spacing:-1px}
+.logo span{color:var(--orange)}
+nav{display:flex;gap:30px;color:#aaa;font-size:13px;font-weight:600}
+nav a:hover{color:var(--orange)}
+.btn{
+  background:var(--orange);color:white;border:0;border-radius:7px;
+  padding:13px 20px;font-weight:800;transition:.2s
+}
+.btn:hover{background:#ff8b3e;transform:translateY(-2px)}
+.hero{
+  min-height:650px;padding:100px 9%;display:flex;align-items:center;
+  position:relative;overflow:hidden;
+  background:radial-gradient(ellipse at 75% 45%,#642b1040,transparent 55%),
+  linear-gradient(110deg,#090909 40%,#1a0e08);
+}
+.hero:after{
+  content:"BLINK";position:absolute;right:-30px;top:90px;
+  font-size:clamp(100px,23vw,300px);font-weight:900;
+  color:#ffffff08;pointer-events:none;
+}
+.hero-content{max-width:650px;position:relative;z-index:1}
+.tag{color:var(--orange);font-size:12px;font-weight:900;letter-spacing:3px}
+h1{font-size:clamp(48px,7vw,82px);line-height:.98;margin:24px 0}
+h1 span{color:var(--orange)}
+.hero p{color:#aaa;line-height:1.8;max-width:500px;margin-bottom:30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.secondary{background:#242424;color:#fff}
+section{padding:85px 9%}
+.section-title{font-size:34px;font-weight:900;margin-bottom:12px}
+.subtitle{color:var(--muted);font-size:14px;margin-bottom:35px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:-35px;position:relative;z-index:2;padding:0 9%}
+.stat{background:#171717;border:1px solid #292929;padding:25px;border-radius:10px}
+.stat strong{font-size:28px;display:block;margin-bottom:7px}
+.stat small{color:#999}
+.orange{color:var(--orange)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid #292929;border-radius:10px;padding:25px}
+.card h3{font-size:19px;margin-bottom:12px}
+.card p{color:#999;font-size:13px;line-height:1.7}
+.price{font-size:30px;font-weight:900;margin:20px 0}
+.card .btn{width:100%}
+.news-date{font-size:11px;color:var(--orange);font-weight:800;margin-bottom:14px}
+.news-card{min-height:180px}
+footer{padding:35px 9%;border-top:1px solid #292929;color:#777;font-size:12px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.modal{display:none;position:fixed;inset:0;background:#000c;z-index:20;align-items:center;justify-content:center;padding:20px}
+.modal.active{display:flex}
+.modal-box{background:#171717;border:1px solid #333;padding:30px;border-radius:12px;width:100%;max-width:390px}
+.modal-box h2{margin-bottom:20px}
+.modal-box input{width:100%;padding:14px;background:#090909;border:1px solid #333;color:white;border-radius:6px;margin-bottom:12px}
+.modal-box .btn{width:100%;margin-top:8px}
+.close{float:right;background:none;color:white;border:0;font-size:22px}
+#accountInfo{color:#aaa;margin:15px 0;font-size:13px}
+@media(max-width:750px){
+  header{padding:0 5%;height:70px}
+  nav{display:none}
+  .hero{padding:85px 7%;min-height:570px}
+  section{padding:65px 7%}
+  .stats{padding:0 7%;grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+}
+</style>
+</head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#home"><img src="blink-logo.jpeg" alt="Логотип Blink RP"><span><b>BLINK RP</b><small>MODERN ROLEPLAY</small></span></a>
-<nav class="links"><a href="#about">О проекте</a><a href="#features">Возможности</a><a href="#start">Как начать</a></nav>
-<a class="btn" href="samp://80.242.59.112:7909">Войти в игру ↗</a>
-</div></header>
+
+<header>
+  <a class="logo" href="#">BLINK<span> RP</span></a>
+  <nav>
+    <a href="#home">Главная</a>
+    <a href="#about">О сервере</a>
+    <a href="#donate">Магазин</a>
+    <a href="#news">Новости</a>
+  </nav>
+  <button class="btn" onclick="openLogin()">Личный кабинет</button>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="wrap hero-inner"><div>
-<div class="eyebrow">Modern RolePlay • SA-MP</div><h1>ТВОЙ<br>ГОРОД.<br><span>ТВОИ</span><br>ПРАВИЛА.</h1>
-<p class="sub">Blink RP — место, где начинается новая история. Выбери свой путь, найди своё окружение и оставь след в городе.</p>
-<div class="actions"><a class="btn" href="samp://80.242.59.112:7909">▶ Подключиться</a><a class="btn ghost" href="#about">О проекте ↓</a></div>
-<div class="ipbar"><span>SERVER ADDRESS</span><strong>80.242.59.112:7909</strong><button class="copy" id="copy">COPY IP</button></div>
-</div><div class="logo-stage"><img src="blink-logo.jpeg" alt="Фирменный оранжевый логотип Blink RP"></div></div></section>
-<section id="about"><div class="wrap"><div class="section-head"><div class="tag">Добро пожаловать в Blink</div><h2 class="heading">Это больше, чем просто сервер.</h2><p class="desc">Создай персонажа, выбери направление и проживи собственную историю в мире Modern RolePlay.</p></div>
-<div class="features" id="features">
-<article class="feature"><div class="num">01 / CITY LIFE</div><h3>Жизнь в городе</h3><p>Исследуй игровой мир, открывай новые места и находи своё дело.</p></article>
-<article class="feature"><div class="num">02 / YOUR PATH</div><h3>Твой собственный путь</h3><p>Развивай персонажа и сам решай, каким будет его следующий шаг.</p></article>
-<article class="feature"><div class="num">03 / COMMUNITY</div><h3>Люди и истории</h3><p>Знакомься, объединяйся с другими игроками и создавай общие истории.</p></article>
-</div></div></section>
-<section class="start" id="start"><div class="wrap"><div class="section-head"><div class="tag">Начни прямо сейчас</div><h2 class="heading">Три шага до игры.</h2><p class="desc">Подключение к Blink RP не займёт много времени.</p></div><div class="steps">
-<article class="step"><div class="num">STEP 01</div><h3>Установи SA-MP</h3><p>Подготовь GTA San Andreas и клиент SA-MP на компьютере.</p></article>
-<article class="step"><div class="num">STEP 02</div><h3>Добавь наш IP</h3><p>Скопируй адрес сервера и добавь его в избранное клиента.</p></article>
-<article class="step"><div class="num">STEP 03</div><h3>Залетай на Blink</h3><p>Подключайся, создавай персонажа и начинай свою историю.</p></article>
-</div></div></section>
-<section class="callout"><div class="wrap"><div class="callout-box"><div><div class="tag">BLINK RP • MODERN ROLEPLAY</div><h2>Увидимся<br>на улицах.</h2><p>Сохрани адрес сервера и присоединяйся к игре.</p></div><a class="btn" href="samp://80.242.59.112:7909">Подключиться ↗</a></div></div></section>
+<div class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">MODERN ROLEPLAY PROJECT</div>
+    <h1>ТВОЯ ИСТОРИЯ.<br><span>ТВОЙ BLINK.</span></h1>
+    <p>
+      Добро пожаловать в Blink RP — мир, где каждое решение
+      меняет твою историю. Создай персонажа, найди своё место
+      и стань частью большого проекта.
+    </p>
+    <div class="actions">
+      <button class="btn" onclick="copyIP()">СКОПИРОВАТЬ IP</button>
+      <a href="#about"><button class="btn secondary">О ПРОЕКТЕ</button></a>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stat"><strong class="orange" id="online">—</strong><small>Игроков онлайн</small></div>
+  <div class="stat"><strong id="serverStatus">Проверка...</strong><small>Статус сервера</small></div>
+  <div class="stat"><strong>SA-MP</strong><small>Игровая платформа</small></div>
+</div>
+
+<section id="about">
+  <div class="section-title">ПОЧЕМУ <span class="orange">BLINK RP?</span></div>
+  <div class="subtitle">Начни свой путь в мире Modern RolePlay.</div>
+  <div class="cards">
+    <div class="card"><h3>01 / Свобода</h3><p>Выбирай собственный путь, развивай персонажа и создавай свою историю.</p></div>
+    <div class="card"><h3>02 / Сообщество</h3><p>Знакомься с игроками, вступай в организации и создавай собственные проекты.</p></div>
+    <div class="card"><h3>03 / Развитие</h3><p>Следи за обновлениями и участвуй в жизни игрового мира.</p></div>
+  </div>
+</section>
+
+<section id="donate">
+  <div class="section-title">МАГАЗИН <span class="orange">ПРИВИЛЕГИЙ</span></div>
+  <div class="subtitle">Выбери подходящий статус для своего персонажа.</div>
+  <div class="cards">
+    <div class="card">
+      <h3>VIP</h3><p>Базовый привилегированный статус.</p>
+      <div class="price">199 ₽</div>
+      <button class="btn" onclick="buy('VIP')">Подробнее</button>
+    </div>
+    <div class="card">
+      <h3>PREMIUM</h3><p>Расширенные возможности и преимущества.</p>
+      <div class="price">399 ₽</div>
+      <button class="btn" onclick="buy('PREMIUM')">Подробнее</button>
+    </div>
+    <div class="card">
+      <h3>LEGEND</h3><p>Особый статус для постоянных игроков.</p>
+      <div class="price">699 ₽</div>
+      <button class="btn" onclick="buy('LEGEND')">Подробнее</button>
+    </div>
+  </div>
+  <p style="color:#777;font-size:12px;margin-top:20px">Демонстрационные цены. Оплата пока не подключена.</p>
+</section>
+
+<section id="news">
+  <div class="section-title">ПОСЛЕДНИЕ <span class="orange">НОВОСТИ</span></div>
+  <div class="subtitle">Всё самое важное о проекте.</div>
+  <div class="cards">
+    <div class="card news-card"><div class="news-date">BLINK RP</div><h3>Добро пожаловать!</h3><p>Сайт проекта находится в разработке. Скоро здесь появятся новости и обновления.</p></div>
+    <div class="card news-card"><div class="news-date">ОБНОВЛЕНИЯ</div><h3>Новые возможности</h3><p>Следи за развитием проекта и не пропускай важные события.</p></div>
+    <div class="card news-card"><div class="news-date">СООБЩЕСТВО</div><h3>Стань частью Blink</h3><p>Присоединяйся к игровому сообществу Blink RP.</p></div>
+  </div>
+</section>
 </main>
-<footer><div class="wrap foot"><div><b>BLINK RP</b> — Modern RolePlay</div><div>SA-MP · 80.242.59.112:7909</div><div>© <span id="year"></span> Blink RP</div></div></footer>
-<div class="toast" id="toast">IP скопирован</div>
+
+<footer>
+  <div>© 2026 BLINK RP. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</div>
+  <div>80.242.59.112:7909</div>
+  <div>MODERN ROLEPLAY</div>
+</footer>
+
+<div class="modal" id="loginModal">
+  <div class="modal-box">
+    <button class="close" onclick="closeLogin()">×</button>
+    <h2>Личный кабинет</h2>
+    <div id="loginForm">
+      <input id="username" placeholder="Логин" autocomplete="username">
+      <input id="password" placeholder="Пароль" type="password" autocomplete="current-password">
+      <button class="btn" onclick="login()">ВОЙТИ</button>
+      <p style="color:#888;font-size:12px;margin-top:15px">Демо-режим: данные сохраняются только в этом браузере.</p>
+    </div>
+    <div id="accountInfo"></div>
+  </div>
+</div>
+
 <script>
-const ip='80.242.59.112:7909';document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('copy').addEventListener('click',async()=>{const t=document.getElementById('toast');try{await navigator.clipboard.writeText(ip);t.textContent='IP скопирован в буфер обмена';}catch(e){t.textContent='IP сервера: '+ip;}t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200);});
-</script></body></html>
+const SERVER_IP = "80.242.59.112:7909";
+
+function copyIP(){
+  navigator.clipboard.writeText(SERVER_IP)
+    .then(()=>alert("IP сервера скопирован: "+SERVER_IP))
+    .catch(()=>alert("IP сервера: "+SERVER_IP));
+}
+
+function openLogin(){
+  document.getElementById("loginModal").classList.add("active");
+  showAccount();
+}
+function closeLogin(){
+  document.getElementById("loginModal").classList.remove("active");
+}
+function login(){
+  const user=document.getElementById("username").value.trim();
+  const pass=document.getElementById("password").value;
+  if(user.length<3 || pass.length<4){
+    alert("Логин: минимум 3 символа. Пароль: минимум 4.");
+    return;
+  }
+  localStorage.setItem("blinkDemoUser",user);
+  showAccount();
+}
+function showAccount(){
+  const user=localStorage.getItem("blinkDemoUser");
+  document.getElementById("loginForm").style.display=user?"none":"block";
+  document.getElementById("accountInfo").innerHTML=user
+    ? "Вы вошли как <b>"+escapeHTML(user)+"</b><br><br><button class='btn' onclick='logout()'>ВЫЙТИ</button>"
+    : "";
+}
+function logout(){
+  localStorage.removeItem("blinkDemoUser");
+  showAccount();
+}
+function escapeHTML(s){
+  return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function buy(item){
+  alert("Вы выбрали "+item+". Реальная система оплаты будет подключена после настройки сервера.");
+}
+
+// Для реального мониторинга понадобится серверный API.
+// Не подставляй сюда фиктивный онлайн.
+document.getElementById("online").textContent="API";
+document.getElementById("serverStatus").textContent="Не подключён";
+</script>
+</body>
+</html>
